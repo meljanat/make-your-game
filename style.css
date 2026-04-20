@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: rgb(8, 2, 27);
+    font-family: sans-serif;
+}
+
+#game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle, rgb(44, 19, 126) 0%, rgba(0, 0, 0, 1) 100%);
+}
+
+.player {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.projectile {
+    position: absolute;
+    width: 5px;
+    height: 15px;
+    border-radius: 5px;
+    background-color: yellow;
+    box-shadow: 0 0 10px yellow, 0 0 20px yellow;
+}
+
+.enemy {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+}
+
+.enemy-projectile {
+    position: absolute;
+    width: 5px;
+    height: 15px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 10px rgb(255, 255, 255), 0 0 20px rgb(243, 243, 243);
+}
+
+#score-display,
+#timer-display,
+#lives-display,
+#level-display {
+    position: absolute;
+    color: white;
+    font-size: 18px;
+    top: 10px;
+}
+
+#score-display {
+    left: 10px;
+    top: 40px;
+}
+
+#timer-display {
+    left: 10px;
+}
+
+#lives-display {
+    right: 10px;
+}
+
+#level-display {
+    right: 10px;
+    top: 40px;
+}
+
+#start-game,
+#pause-menu,
+#game-over,
+.winner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    max-width: 400px;
+    background-color: rgb(30, 13, 88);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 50px rgba(157, 150, 255, 0.5);
+    border: 2px solid rgb(79, 55, 156);
+    z-index: 1000;
+}
+
+#pause-menu {
+    display: none;
+}
+
+#game-over {
+    background-color: rgb(124, 0, 0);
+    box-shadow: 0 0 50px rgba(255, 150, 150, 0.5);
+    border-color: rgb(156, 55, 55);
+}
+
+.winner-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: rgb(127, 107, 194);
+    margin-bottom: 20px;
+}
+
+button {
+    margin: 10px 5px 0;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #ffffff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: rgb(200, 200, 200);
+}
+
+.continueBtn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.continueBtn:hover {
+    background-color: #45a049;
+}

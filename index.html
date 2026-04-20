@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./images/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./style.css">
+    <title>Space Invader</title>
+</head>
+
+<body>
+    <div id="game-container">
+        <div id="score-display">Score: 0</div>
+        <div id="lives-display">Lives: <span id="lives-count">3</span></div>
+        <div id="level-display">Level: <span id="level-count">1</span></div>
+        <div id="timer-display">Time: 00:00</div>
+
+        <div id="start-game">
+            <h2>Welcome, Commander!</h2>
+            <p>The galaxy is under threat, and you're our only hope.<br>
+                Prepare your ship, charge your weapons. The battle begins now!</p>
+            <button id="start-button">Start</button>
+        </div>
+
+        <div id="pause-menu"></div>
+
+        <img src="./images/ship.png" class="player">
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
